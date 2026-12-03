@@ -4,16 +4,16 @@ package distribution
 
 import (
 	"context"
+	"io"
 	"sort"
 
 	"github.com/containerd/log"
 	"github.com/containerd/platforms"
-	"github.com/docker/distribution"
 	"github.com/docker/distribution/manifest/manifestlist"
 	ocispec "github.com/opencontainers/image-spec/specs-go/v1"
 )
 
-func (ld *layerDescriptor) open(ctx context.Context) (distribution.ReadSeekCloser, error) {
+func (ld *layerDescriptor) open(ctx context.Context) (io.ReadSeekCloser, error) {
 	blobs := ld.repo.Blobs(ctx)
 	return blobs.Open(ctx, ld.digest)
 }

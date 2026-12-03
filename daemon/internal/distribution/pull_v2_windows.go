@@ -30,7 +30,7 @@ func (ld *layerDescriptor) Descriptor() distribution.Descriptor {
 	return distribution.Descriptor{}
 }
 
-func (ld *layerDescriptor) open(ctx context.Context) (distribution.ReadSeekCloser, error) {
+func (ld *layerDescriptor) open(ctx context.Context) (io.ReadSeekCloser, error) {
 	blobs := ld.repo.Blobs(ctx)
 	rsc, err := blobs.Open(ctx, ld.digest)
 
