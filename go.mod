@@ -34,7 +34,7 @@ require (
 	github.com/creack/pty v1.1.24
 	github.com/deckarep/golang-set/v2 v2.8.0
 	github.com/distribution/reference v0.6.0
-	github.com/docker/distribution v2.8.3+incompatible
+	github.com/docker/distribution v2.8.4-0.20260923142519-db037680f2ac+incompatible
 	github.com/docker/go-connections v0.6.0
 	github.com/docker/go-events v0.0.0-20250808211157-605354379745
 	github.com/docker/go-metrics v0.0.1
